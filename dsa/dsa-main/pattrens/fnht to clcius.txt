@@ -1,0 +1,22 @@
+//farenheit to celcius table
+
+#include <iostream>
+using namespace std;
+int main() {
+    // Write C++ code here
+   int n,i,j;
+   cout<<"Enter no. upto which you want to print farhenniet to celcius table :";
+   cin>>n;
+  
+   i=32;
+   while(i<=n){
+       
+       
+       cout<<i<<"degree f"<<" = "<<((i-32)/1.8)<<"degree celcius";
+            cout<<"\n";
+       i++;
+   }
+
+
+    return 0;
+}

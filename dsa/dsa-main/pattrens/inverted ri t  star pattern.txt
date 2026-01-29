@@ -1,0 +1,27 @@
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    int n,space,j;
+    int i=1;
+    cout<<"enter n:";
+    cin>>n;
+    while(i<=n)
+    {j=n;
+        while(j>=i)
+        {
+            
+            cout<<"*";
+            
+            j--;
+        }
+       
+        
+        cout<<endl;
+        i++;
+       
+    }
+    
+    return 0;
+}

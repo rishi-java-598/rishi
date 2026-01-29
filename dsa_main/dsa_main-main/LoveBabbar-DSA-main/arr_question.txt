@@ -1,0 +1,7 @@
+Find all permutations of an array (with/without duplicates)
+Find all subsets (power set) of an array
+Find all unique subsets (handling duplicates)
+Find all subsequences of an array
+Find all combinations that sum up to a given target (Combination Sum variants)
+Generate all valid parentheses (or other combinatorial objects)
+Find all permutations of a string

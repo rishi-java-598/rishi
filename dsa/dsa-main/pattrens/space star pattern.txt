@@ -1,0 +1,32 @@
+
+
+#include <iostream>
+using namespace std;
+int main() {
+ int i,j,n;
+ i=1;
+int space;
+ cin>>n;
+
+ while(i<=n)
+ {  
+     space=n-i;
+     while(space)
+     {
+         cout<<" ";
+         space--;
+     }
+    j=1;
+    while(j<=i)
+    {
+        cout<<"*";
+        j=j+1;
+    }
+   
+  
+cout<<endl;
+
+i++;
+}
+    return 0;
+}

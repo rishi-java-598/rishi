@@ -1,0 +1,25 @@
+regression           d
+classification         
+
+
+
+
+dataset :-
+datacollection  
+preprocessing        d
+updation
+corelation\variance
+mean median mode
+encoding             
+
+
+flask or django
+mysql
+html
+
+
+srs
+
+
+resources
+codebasics  ::vishal patel

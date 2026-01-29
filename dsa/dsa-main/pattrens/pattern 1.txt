@@ -1,0 +1,27 @@
+//farenheit to celcius table
+
+#include <iostream>
+using namespace std;
+int main() {
+    // Write C++ code here
+   int n,i,j;
+   
+   cin>>n;
+  i=1;
+  int x;
+   while(i<=n){
+       x=1;
+       j=1;
+              while(j<=n)
+                {
+                     cout<<" "<<x;
+                     j++;
+                     x++;
+                 }
+       cout<<"\n";
+       i++;
+   }
+
+
+    return 0;
+}

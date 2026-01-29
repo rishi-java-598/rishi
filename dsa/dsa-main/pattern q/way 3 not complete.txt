@@ -1,0 +1,27 @@
+
+
+#include <iostream>
+using namespace std;
+int main() {
+ int i,j,n;
+ i=1;
+int x;
+ cin>>n;
+ 
+ while(i<=n)
+ {  j=n;
+    while(j>=n-i+1)
+        {
+            cout<<" "<<j-2-i;
+            
+            j--;
+           
+        }
+        cout<<endl;
+     i++;
+     
+ }
+
+
+    return 0;
+}

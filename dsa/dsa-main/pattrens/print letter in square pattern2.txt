@@ -1,0 +1,29 @@
+
+
+#include <iostream>
+using namespace std;
+int main() {
+ int i,j,n;
+ i=1;
+
+ cin>>n;
+ char x;
+ while(i<=n)
+ {  j=1;
+    while(j<=n)
+        {x='A'+i-1;
+            cout<<" "<<x;
+            
+            j++;
+            
+           
+        }
+        cout<<endl;
+     i++;
+    
+     
+ }
+
+
+    return 0;
+}

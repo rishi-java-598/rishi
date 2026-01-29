@@ -1,0 +1,28 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+using namespace std;
+int main() {
+    int a;
+
+    cout<<"enter a:";
+    cin>>a;
+     
+    
+    // Write C++ code here
+   
+   if(a>0)
+   {
+       cout<<" a is positive";
+   }
+   
+   else if(a<0)
+   {
+       cout<<"a is negative";
+   }
+   else
+    {
+       cout<<" a is 0";
+   }
+
+    return 0;
+}

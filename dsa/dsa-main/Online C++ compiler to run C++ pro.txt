@@ -1,0 +1,36 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+#include <string>
+#include <algorithm>
+using namespace std;
+
+
+bool palindrome(string s){
+    int i=0;
+    int j=s.size()-1;
+
+    while(i<=j)
+    {
+        if(s[i]!=s[j]){
+
+            return false;
+        }
+        i++;
+        j--;
+    }
+   return true;
+}
+
+split(string s)
+{
+    
+    
+} 
+
+
+int main() {
+   string s;
+   s="abacacddd";
+   
+    return 0;
+}
